@@ -24,7 +24,7 @@ Mechanical Engineering student at **UDLAP** 🇲🇽 and a member of UDLAP's rep
 - **Designed** an Ackermann steering system for a '65 Mustang chassis in SolidWorks.
 - **Modeled** [Compacta-R](https://github.com/artemio-esp/Compacta-R), our team's waste compactor for informal recyclers, for Dassault Systèmes' AAKRUTI competition.
 - **Trained** the ML model for [Tlane](https://github.com/artemio-esp/Tlane), winner of the UDLAP iOS Hackathon 2026.
-- **Producer** of the STEMpire Podcast.
+- **Occasional Co-Host** of the STEMpire Podcast.
 
 ---
 
@@ -32,10 +32,10 @@ Mechanical Engineering student at **UDLAP** 🇲🇽 and a member of UDLAP's rep
 
 | Area | Tools |
 | --- | --- |
-| **Mechanical design** | ![SolidWorks](https://img.shields.io/badge/SolidWorks-DA291C?style=for-the-badge&logo=dassaultsystemes&logoColor=white) ![3D Printing](https://img.shields.io/badge/3D_Printing-FF6F00?style=for-the-badge) |
+| **Mechanical design** | ![SolidWorks](https://img.shields.io/badge/SolidWorks-DA291C?style=for-the-badge&logo=dassaultsystemes&logoColor=white) ![CATIA](https://img.shields.io/badge/CATIA-005386?style=for-the-badge&logo=dassaultsystemes&logoColor=white) |
 | **iOS apps** | ![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white) ![SwiftUI](https://img.shields.io/badge/SwiftUI-0D96F6?style=for-the-badge&logo=swift&logoColor=white) |
 | **Technical writing** | ![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white) |
-| **Learning** | ![ROS 2](https://img.shields.io/badge/ROS_2-22314E?style=for-the-badge&logo=ros&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![German](https://img.shields.io/badge/German-A1%E2%80%93A2-000000?style=for-the-badge) |
+| **Learning** | ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![German](https://img.shields.io/badge/German-A1%E2%80%93A2-000000?style=for-the-badge) |
 
 ---
 
